@@ -1,0 +1,11 @@
+2025-07-14 15:21:49 - DockStream version used: 1.0.0
+2025-07-14 15:21:49 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 15:21:49 - Starting generation of pool RDkit_pool.
+2025-07-14 15:21:49 - As input is SDF, coordinate generation is skipped.
+2025-07-14 15:21:49 - Completed construction of pool RDkit_pool.
+2025-07-14 15:21:49 - Starting docking run AutoDockVina.
+2025-07-14 15:22:01 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 15:22:13 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 15:22:25 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 15:22:32 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 15:22:32 - Completed docking run AutoDockVina.

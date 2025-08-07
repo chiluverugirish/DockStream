@@ -1,0 +1,65 @@
+{
+  "docking": {
+    "header": {
+      "logging": {
+        "logfile": "/home/protacinvent/raid_protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/results/ADV_docking.log"
+      }
+    },
+    "ligand_preparation": {
+      "embedding_pools": [
+        {
+          "pool_id": "Corina_pool",
+          "type": "Corina",
+          "parameters": {
+            "prefix_execution": "module load corina"
+          },
+          "input": {
+            "standardize_smiles": false,
+            "type": "smi",
+            "input_path": "/raid/ddprojects/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/../data/1UYD/ligands_smiles.txt"
+          },
+          "output": {
+            "conformer_path": "/home/protacinvent/raid_protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/results/ADV_embedded_ligands.sdf",
+            "format": "sdf"
+          }
+        }
+      ]
+    },
+    "docking_runs": [
+      {
+        "backend": "AutoDockVina",
+        "run_id": "AutoDockVina",
+        "input_pools": [
+          "Corina_pool"
+        ],
+        "parameters": {
+          "binary_location": "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/AutoDock-Vina-1.2.3",
+          "parallelization": {
+            "number_cores": 4
+          },
+          "seed": 42,
+          "receptor_pdbqt_path": [
+            "/home/protacinvent/raid_protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/results/ADV_receptor.pdbqt"
+          ],
+          "number_poses": 2,
+          "search_space": {
+            "--center_x": 3.3,
+            "--center_y": 11.5,
+            "--center_z": 24.8,
+            "--size_x": 15,
+            "--size_y": 10,
+            "--size_z": 10
+          }
+        },
+        "output": {
+          "poses": {
+            "poses_path": "/home/protacinvent/raid_protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/results/ADV_ligands_docked.sdf"
+          },
+          "scores": {
+            "scores_path": "/home/protacinvent/raid_protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/DockStreamCommunity/notebooks/results/ADV_scores.csv"
+          }
+        }
+      }
+    ]
+  }
+}

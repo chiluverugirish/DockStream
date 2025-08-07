@@ -1,0 +1,67 @@
+{
+  "ligand_preparation": {
+    "type": "RDkit"
+  },
+    "docking": {  
+    "backend": "AutoDockVina",  
+    "ligand_preparation": {
+      "type": "RDkit" ,
+      "embedding_pools": [
+      {
+        "pool_id": "RDkit_pool",
+        "type": "RDkit",  
+        "input": {
+          "smiles": "CCO" 
+        }
+      }
+    ]
+    },
+    "receptor": {
+      "path": "test_receptor.pdbqt"  
+    },
+    "search_space": {
+      "--center_x": 0.0,
+      "--center_y": 0.0,
+      "--center_z": 0.0,
+      "--size_x": 20.0,
+      "--size_y": 20.0,
+      "--size_z": 20.0
+    }
+  },
+  "docking_runs": [
+    {
+      "backend": "AutoDockVina",
+      "run_id": "test_run",
+      "input_pools": [
+        "RDkit_pool"
+      ],
+      "parameters": {
+        "binary_location": "vina",
+        "parallelization": {
+          "number_cores": 1
+        },
+        "seed": 42,
+        "receptor_pdbqt_path": [
+          "test_receptor.pdbqt"
+        ],
+        "number_poses": 1,
+        "search_space": {
+          "--center_x": 0.0,
+          "--center_y": 0.0,
+          "--center_z": 0.0,
+          "--size_x": 20.0,
+          "--size_y": 20.0,
+          "--size_z": 20.0
+        }
+      },
+      "output": {
+        "poses": {
+          "poses_path": "/home/protacinvent/Desktop/Getting Started/protac-invent//DockStream-master/result/BTK/docked_result_docking_weight1_custom_sum_contain_oxygen_bond_distance_aromatic_linkinvent_7_9_3/ADV_ligands_docked.sdf"
+        },
+        "scores": {
+          "scores_path": "/home/protacinvent/Desktop/Getting Started/protac-invent//DockStream-master/result/BTK/docked_result_docking_weight1_custom_sum_contain_oxygen_bond_distance_aromatic_linkinvent_7_9_3/ADV_scores.csv"
+        }
+      }
+    }
+  ]
+}

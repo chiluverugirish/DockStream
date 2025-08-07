@@ -1,0 +1,59 @@
+2025-07-16 10:33:05 - DockStream version used: 1.0.0
+2025-07-16 10:33:05 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-16 10:33:05 - Starting generation of pool RDkit_pool.
+2025-07-16 10:33:05 - As input is SDF, coordinate generation is skipped.
+2025-07-16 10:33:05 - Completed construction of pool RDkit_pool.
+2025-07-16 10:33:05 - Starting docking run AutoDockVina.
+2025-07-16 10:33:05 - Failed when executing run AutoDockVina.
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 511, in _dock
+    raise DockingRunFailed("Specified PDBQT path to target (receptor) does not exist - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Specified PDBQT path to target (receptor) does not exist - abort.
+2025-07-16 10:33:05 - Exception reads: Specified PDBQT path to target (receptor) does not exist - abort..
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 511, in _dock
+    raise DockingRunFailed("Specified PDBQT path to target (receptor) does not exist - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Specified PDBQT path to target (receptor) does not exist - abort.
+2025-07-16 10:33:18 - DockStream version used: 1.0.0
+2025-07-16 10:33:18 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-16 10:33:18 - Starting generation of pool RDkit_pool.
+2025-07-16 10:33:18 - As input is SDF, coordinate generation is skipped.
+2025-07-16 10:33:18 - Completed construction of pool RDkit_pool.
+2025-07-16 10:33:18 - Starting docking run AutoDockVina.
+2025-07-16 10:33:18 - Failed when executing run AutoDockVina.
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 511, in _dock
+    raise DockingRunFailed("Specified PDBQT path to target (receptor) does not exist - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Specified PDBQT path to target (receptor) does not exist - abort.
+2025-07-16 10:33:18 - Exception reads: Specified PDBQT path to target (receptor) does not exist - abort..
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 511, in _dock
+    raise DockingRunFailed("Specified PDBQT path to target (receptor) does not exist - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Specified PDBQT path to target (receptor) does not exist - abort.
+2025-07-16 10:35:15 - DockStream version used: 1.0.0
+2025-07-16 10:35:15 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-16 10:35:15 - Starting generation of pool RDkit_pool.
+2025-07-16 10:35:15 - As input is SDF, coordinate generation is skipped.
+2025-07-16 10:35:15 - Completed construction of pool RDkit_pool.
+2025-07-16 10:35:15 - Starting docking run AutoDockVina.
+2025-07-16 10:35:28 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-16 10:35:40 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-16 10:35:52 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-16 10:36:00 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-16 10:36:00 - Completed docking run AutoDockVina.

@@ -1,0 +1,63 @@
+{
+  "docking": {
+    "header": {
+      "logging": {
+        "logfile": "Results/logs-dock.log"
+      }
+    },
+    "ligand_preparation": {
+      "embedding_pools": [
+        {
+          "pool_id": "RDkit_pool",
+          "type": "RDkit",
+          "parameters": {
+            "prefix_execution": "module load RDkit"
+          },
+          "input": {
+            "standardize_smiles": false,
+            "type": "sdf",
+              
+            "input_path": "abc2.sdf"
+          }
+        }
+      ]
+    },
+    "docking_runs": [
+      {
+        "backend": "AutoDockVina",
+        "run_id": "AutoDockVina",
+        "input_pools": [
+          "RDkit_pool"
+        ],
+        "parameters": {
+          "binary_location": "/home/protacinvent/.conda/envs/DockStream/bin/vina",
+          "parallelization": {
+            "number_cores": 30
+          },
+          "seed": 42,
+          "receptor_pdbqt_path": [
+            "result/BTK/6w8i_apo.pdbqt"
+          ],
+          "number_poses": 2,
+          "search_space": {
+            "--center_x": -25.12,
+            "--center_y": -21.29,
+            "--center_z": 21.71,
+            "--size_x": 40,
+            "--size_y": 40,
+            "--size_z": 40
+          },
+          "local_only": true
+        },
+        "output": {
+          "poses": {
+            "poses_path": "result-g/ADV_ligands_docked-final.sdf"
+          },
+          "scores": {
+            "scores_path": "result-g/ADV_scores-final.csv"
+          }
+        }
+      }
+    ]
+  }
+}

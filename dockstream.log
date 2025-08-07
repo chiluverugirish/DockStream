@@ -1,0 +1,65 @@
+2025-06-24 11:13:40 - DockStream version used: 1.0.0
+2025-06-24 11:13:40 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-01 12:12:59 - DockStream version used: 1.0.0
+2025-07-01 12:12:59 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 12:20:55 - DockStream version used: 1.0.0
+2025-07-02 12:20:55 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 12:20:59 - DockStream version used: 1.0.0
+2025-07-02 12:20:59 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 12:21:22 - DockStream version used: 1.0.0
+2025-07-02 12:21:22 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 12:56:45 - DockStream version used: 1.0.0
+2025-07-02 12:56:45 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 12:56:52 - DockStream version used: 1.0.0
+2025-07-02 12:56:52 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 14:58:11 - DockStream version used: 1.0.0
+2025-07-02 14:58:11 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 15:03:19 - DockStream version used: 1.0.0
+2025-07-02 15:03:19 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 15:03:57 - DockStream version used: 1.0.0
+2025-07-02 15:03:57 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 15:05:04 - DockStream version used: 1.0.0
+2025-07-02 15:05:04 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 15:05:48 - DockStream version used: 1.0.0
+2025-07-02 15:05:48 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 15:07:46 - DockStream version used: 1.0.0
+2025-07-02 15:07:46 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 19:20:30 - DockStream version used: 1.0.0
+2025-07-02 19:20:30 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-02 19:20:35 - DockStream version used: 1.0.0
+2025-07-02 19:20:35 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:18:09 - DockStream version used: 1.0.0
+2025-07-03 09:18:09 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:18:25 - DockStream version used: 1.0.0
+2025-07-03 09:18:25 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:18:37 - DockStream version used: 1.0.0
+2025-07-03 09:18:37 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:18:42 - DockStream version used: 1.0.0
+2025-07-03 09:18:42 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:26:33 - DockStream version used: 1.0.0
+2025-07-03 09:26:33 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-03 09:26:33 - Starting generation of pool RDkit_pool.
+2025-07-03 09:26:33 - Input type has not been explicitly specified, will attempt to infer it - this is not recommended.
+2025-07-03 09:26:33 - Inferred pool type CONSOLE.
+2025-07-03 09:26:33 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 127, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 55, in get_ligands
+    return self._ligands_from_console()
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 68, in _ligands_from_console
+    ligand_smiles = self.smiles.split(';')
+AttributeError: 'NoneType' object has no attribute 'split'
+2025-07-03 09:26:33 - Exception reads: 'NoneType' object has no attribute 'split'.
+Traceback (most recent call last):
+  File "docker.py", line 127, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 55, in get_ligands
+    return self._ligands_from_console()
+  File "/home/protacinvent/Desktop/Getting Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 68, in _ligands_from_console
+    ligand_smiles = self.smiles.split(';')
+AttributeError: 'NoneType' object has no attribute 'split'

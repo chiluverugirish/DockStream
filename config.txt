@@ -1,0 +1,12 @@
+receptor = 4ICU.pdbqt
+ligand = ibrutinib.pdbqt
+
+center_x = 17.0
+center_y = 3.0
+center_z = 22.0
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+out = docked_ibrutinib.pdbqt

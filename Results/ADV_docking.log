@@ -1,0 +1,442 @@
+2025-07-14 10:35:47 - DockStream version used: 1.0.0
+2025-07-14 10:35:47 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 10:35:47 - Starting generation of pool RDkit_pool.
+2025-07-14 10:35:47 - As input is SDF, coordinate generation is skipped.
+2025-07-14 10:35:47 - Completed construction of pool RDkit_pool.
+2025-07-14 10:35:47 - Starting docking run AutoDockVina.
+2025-07-14 10:35:59 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 10:36:11 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 10:36:22 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 10:36:30 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 10:36:30 - Completed docking run AutoDockVina.
+2025-07-14 11:25:00 - DockStream version used: 1.0.0
+2025-07-14 11:25:00 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 11:25:00 - Starting generation of pool RDkit_pool.
+2025-07-14 11:25:01 - As input is SDF, coordinate generation is skipped.
+2025-07-14 11:25:01 - Completed construction of pool RDkit_pool.
+2025-07-14 11:25:01 - Starting docking run AutoDockVina.
+2025-07-14 11:25:12 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 11:25:24 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 11:25:36 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 11:25:44 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 11:25:44 - Completed docking run AutoDockVina.
+2025-07-14 11:53:04 - command_line_interface - INFO - DockStream version used: 1.0.0
+2025-07-14 11:53:04 - command_line_interface - WARNING - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 11:53:04 - command_line_interface - INFO - Starting generation of pool RDkit_pool.
+2025-07-14 11:53:04 - command_line_interface - DEBUG - Loaded 94 molecules.
+2025-07-14 11:53:04 - command_line_interface - INFO - As input is SDF, coordinate generation is skipped.
+2025-07-14 11:53:04 - command_line_interface - INFO - Completed construction of pool RDkit_pool.
+2025-07-14 11:53:04 - command_line_interface - INFO - Starting docking run AutoDockVina.
+2025-07-14 11:53:04 - docking - DEBUG - Checked AutoDock Vina backend availability (prefix_execution=None).
+2025-07-14 11:53:04 - docking - DEBUG - Split ligands into 94 sublists for docking.
+2025-07-14 11:53:19 - docking - INFO - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 11:53:33 - docking - INFO - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 11:53:49 - docking - INFO - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 11:53:57 - docking - INFO - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 11:53:57 - docking - DEBUG - Attempted to dock 94 molecules.
+2025-07-14 11:53:57 - docking - DEBUG - 0 ligand(s) completely failed to dock
+2025-07-14 11:53:57 - docking - DEBUG - 0 ligand enumeration(s) failed to dock (did not return a pose and score)
+2025-07-14 11:53:57 - docking - DEBUG - Wrote docked ligands to file Results/ADV_ligands_docked03.sdf.
+2025-07-14 11:53:57 - docking - DEBUG - Wrote result of docking run to file Results/ADV_scores03.csv with mode set to "all" (94 rows).
+2025-07-14 11:53:57 - command_line_interface - INFO - Completed docking run AutoDockVina.
+2025-07-14 11:58:43 - command_line_interface - INFO - DockStream version used: 1.0.0
+2025-07-14 11:58:43 - command_line_interface - WARNING - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 11:58:43 - command_line_interface - INFO - Starting generation of pool RDkit_pool.
+2025-07-14 11:58:43 - command_line_interface - DEBUG - Loaded 94 molecules.
+2025-07-14 11:58:43 - command_line_interface - INFO - As input is SDF, coordinate generation is skipped.
+2025-07-14 11:58:43 - command_line_interface - INFO - Completed construction of pool RDkit_pool.
+2025-07-14 11:58:43 - command_line_interface - INFO - Starting docking run AutoDockVina.
+2025-07-14 11:58:43 - command_line_interface - ERROR - Failed when executing run AutoDockVina.
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 504, in _dock
+    self._initialize_executors()
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 208, in _initialize_executors
+    raise DockingRunFailed("Cannot initialize AutoDock Vina docker, as backend is not available - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Cannot initialize AutoDock Vina docker, as backend is not available - abort.
+2025-07-14 11:58:43 - command_line_interface - ERROR - Exception reads: Cannot initialize AutoDock Vina docker, as backend is not available - abort..
+Traceback (most recent call last):
+  File "docker.py", line 179, in <module>
+    docker.dock()
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 504, in _dock
+    self._initialize_executors()
+  File "/raid/ddprojects/protacinvent/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 208, in _initialize_executors
+    raise DockingRunFailed("Cannot initialize AutoDock Vina docker, as backend is not available - abort.")
+dockstream.utils.dockstream_exceptions.DockingRunFailed: Cannot initialize AutoDock Vina docker, as backend is not available - abort.
+2025-07-14 12:21:44 - DockStream version used: 1.0.0
+2025-07-14 12:21:44 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 12:21:44 - Starting generation of pool RDkit_pool.
+2025-07-14 12:21:44 - As input is SDF, coordinate generation is skipped.
+2025-07-14 12:21:44 - Completed construction of pool RDkit_pool.
+2025-07-14 12:21:44 - Starting docking run AutoDockVina.
+2025-07-14 12:21:56 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 12:22:08 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 12:22:22 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 12:22:30 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 12:22:30 - Completed docking run AutoDockVina.
+2025-07-14 12:46:51 - DockStream version used: 1.0.0
+2025-07-14 12:46:51 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 12:46:51 - Starting generation of pool RDkit_pool.
+2025-07-14 12:46:51 - As input is SDF, coordinate generation is skipped.
+2025-07-14 12:46:51 - Completed construction of pool RDkit_pool.
+2025-07-14 12:46:51 - Starting docking run AutoDockVina.
+2025-07-14 12:47:03 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 12:47:16 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 12:47:28 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 12:47:36 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 12:47:36 - Completed docking run AutoDockVina.
+2025-07-14 14:50:00 - DockStream version used: 1.0.0
+2025-07-14 14:50:00 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 14:50:00 - Starting generation of pool RDkit_pool.
+2025-07-14 14:50:00 - As input is SDF, coordinate generation is skipped.
+2025-07-14 14:50:00 - Completed construction of pool RDkit_pool.
+2025-07-14 14:50:00 - Starting docking run AutoDockVina.
+2025-07-14 14:50:12 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 14:50:24 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 14:50:37 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 14:50:45 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 14:50:45 - Completed docking run AutoDockVina.
+2025-07-14 15:14:17 - DockStream version used: 1.0.0
+2025-07-14 15:14:17 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 15:14:17 - Starting generation of pool RDkit_pool.
+2025-07-14 15:14:17 - As input is SDF, coordinate generation is skipped.
+2025-07-14 15:14:17 - Completed construction of pool RDkit_pool.
+2025-07-14 15:14:17 - Starting docking run AutoDockVina.
+2025-07-14 15:14:29 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 15:14:43 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 15:14:55 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 15:15:03 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 15:15:03 - Completed docking run AutoDockVina.
+2025-07-14 15:16:08 - DockStream version used: 1.0.0
+2025-07-14 15:16:08 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 15:16:08 - Starting generation of pool RDkit_pool.
+2025-07-14 15:16:08 - As input is SDF, coordinate generation is skipped.
+2025-07-14 15:16:08 - Completed construction of pool RDkit_pool.
+2025-07-14 15:16:08 - Starting docking run AutoDockVina.
+2025-07-14 15:16:20 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 15:16:32 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 15:16:45 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 15:16:53 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 15:16:53 - Completed docking run AutoDockVina.
+2025-07-14 15:20:36 - DockStream version used: 1.0.0
+2025-07-14 15:20:36 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 15:20:36 - Starting generation of pool RDkit_pool.
+2025-07-14 15:20:36 - As input is SDF, coordinate generation is skipped.
+2025-07-14 15:20:36 - Completed construction of pool RDkit_pool.
+2025-07-14 15:20:36 - Starting docking run AutoDockVina.
+2025-07-14 16:19:27 - DockStream version used: 1.0.0
+2025-07-14 16:19:27 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-14 16:19:27 - Starting generation of pool RDkit_pool.
+2025-07-14 16:19:27 - As input is SDF, coordinate generation is skipped.
+2025-07-14 16:19:27 - Completed construction of pool RDkit_pool.
+2025-07-14 16:19:27 - Starting docking run AutoDockVina.
+2025-07-14 16:19:38 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-14 16:19:50 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-14 16:20:01 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-14 16:20:09 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-14 16:20:09 - Completed docking run AutoDockVina.
+2025-07-15 00:47:59 - DockStream version used: 1.0.0
+2025-07-15 00:47:59 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 00:47:59 - Starting generation of pool RDkit_pool.
+2025-07-15 00:47:59 - As input is SDF, coordinate generation is skipped.
+2025-07-15 00:47:59 - Completed construction of pool RDkit_pool.
+2025-07-15 00:47:59 - Starting docking run AutoDockVina.
+2025-07-15 00:48:12 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 00:48:41 - DockStream version used: 1.0.0
+2025-07-15 00:48:41 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 00:48:41 - Starting generation of pool RDkit_pool.
+2025-07-15 00:48:41 - As input is SDF, coordinate generation is skipped.
+2025-07-15 00:48:41 - Completed construction of pool RDkit_pool.
+2025-07-15 00:48:41 - Starting docking run AutoDockVina.
+2025-07-15 00:48:53 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 00:49:05 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 00:49:16 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 00:49:23 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 00:49:23 - Completed docking run AutoDockVina.
+2025-07-15 09:44:32 - DockStream version used: 1.0.0
+2025-07-15 09:44:32 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 09:44:32 - Starting generation of pool RDkit_pool.
+2025-07-15 09:44:32 - As input is SDF, coordinate generation is skipped.
+2025-07-15 09:44:32 - Completed construction of pool RDkit_pool.
+2025-07-15 09:44:32 - Starting docking run AutoDockVina.
+2025-07-15 09:44:44 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 09:44:56 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 09:45:08 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 09:45:15 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 09:45:15 - Completed docking run AutoDockVina.
+2025-07-15 10:18:26 - DockStream version used: 1.0.0
+2025-07-15 10:18:26 - Gold backend not loaded; skipping.
+2025-07-15 10:18:26 - Starting pool RDkit_pool
+2025-07-15 10:18:26 - Input type has not been explicitly specified, will attempt to infer it - this is not recommended.
+2025-07-15 10:18:26 - Inferred pool type CONSOLE.
+2025-07-15 10:18:31 - Of 12, 8 could not be embedded.
+2025-07-15 10:18:31 - Completed pool RDkit_pool
+2025-07-15 10:18:31 - Starting docking run AutoDockVina
+2025-07-15 10:18:31 - Run AutoDockVina failed: unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/docker.py", line 369, in <module>
+    docker.dock()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 527, in _dock
+    cur_slice_sublists)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 333, in _generate_temporary_input_output_terminal_files
+    ligand_identifiers.append(ligand.get_identifier())
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand.py", line 129, in get_identifier
+    return self._name + ':' + str(self.get_enumeration())
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2025-07-15 10:19:01 - DockStream version used: 1.0.0
+2025-07-15 10:19:01 - Gold backend not loaded; skipping.
+2025-07-15 10:19:01 - Starting pool RDkit_pool
+2025-07-15 10:19:01 - Input type has not been explicitly specified, will attempt to infer it - this is not recommended.
+2025-07-15 10:19:01 - Inferred pool type CONSOLE.
+2025-07-15 10:19:06 - Of 12, 8 could not be embedded.
+2025-07-15 10:19:06 - Completed pool RDkit_pool
+2025-07-15 10:19:06 - Starting docking run AutoDockVina
+2025-07-15 10:19:06 - Run AutoDockVina failed: unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "docker.py", line 369, in <module>
+    docker.dock()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/docker.py", line 132, in dock
+    self._dock(number_cores=number_cores)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 527, in _dock
+    cur_slice_sublists)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/AutodockVina/AutodockVina_docker.py", line 333, in _generate_temporary_input_output_terminal_files
+    ligand_identifiers.append(ligand.get_identifier())
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand.py", line 129, in get_identifier
+    return self._name + ':' + str(self.get_enumeration())
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2025-07-15 10:19:29 - DockStream version used: 1.0.0
+2025-07-15 10:19:29 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 10:19:29 - Starting generation of pool RDkit_pool.
+2025-07-15 10:19:29 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:19:29 - Exception reads: ('Input file type SMILES is not supported.', 'error').
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:19:52 - DockStream version used: 1.0.0
+2025-07-15 10:19:52 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 10:19:52 - Starting generation of pool RDkit_pool.
+2025-07-15 10:19:52 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:19:52 - Exception reads: ('Input file type SMILES is not supported.', 'error').
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:22:24 - DockStream version used: 1.0.0
+2025-07-15 10:22:24 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 10:22:24 - Starting generation of pool RDkit_pool.
+2025-07-15 10:22:24 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 127, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:22:24 - Exception reads: ('Input file type SMILES is not supported.', 'error').
+Traceback (most recent call last):
+  File "docker.py", line 127, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 10:58:12 - DockStream version used: 1.0.0
+2025-07-15 10:58:12 - Gold backend not loaded; skipping.
+2025-07-15 10:58:12 - Starting pool RDkit_pool
+2025-07-15 10:58:12 - Pool RDkit_pool failed: ('Input file type SMILES is not supported.', 'error')
+Traceback (most recent call last):
+  File "docker.py", line 321, in <module>
+    ligand_number_start=0
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 11:01:09 - DockStream version used: 1.0.0
+2025-07-15 11:01:09 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 11:01:09 - Starting generation of pool RDkit_pool.
+2025-07-15 11:01:09 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 328, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 11:01:09 - Exception reads: ('Input file type SMILES is not supported.', 'error').
+Traceback (most recent call last):
+  File "docker.py", line 328, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 11:01:43 - DockStream version used: 1.0.0
+2025-07-15 11:01:43 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 11:01:43 - Starting generation of pool RDkit_pool.
+2025-07-15 11:01:43 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 11:01:43 - Exception reads: ('Input file type SMILES is not supported.', 'error').
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 28, in embed_ligands
+    list_ligands = lig_inp_parser.get_ligands()
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/core/ligand/ligand_input_parser.py", line 65, in get_ligands
+    raise LigandPreparationFailed(f"Input file type {self.input.type} is not supported.", _LE.ERROR)
+dockstream.utils.dockstream_exceptions.LigandPreparationFailed: ('Input file type SMILES is not supported.', 'error')
+2025-07-15 11:04:25 - DockStream version used: 1.0.0
+2025-07-15 11:04:25 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 11:04:25 - Starting generation of pool RDkit_pool.
+2025-07-15 11:04:25 - As input is SDF, coordinate generation is skipped.
+2025-07-15 11:04:25 - Completed construction of pool RDkit_pool.
+2025-07-15 11:04:25 - Starting docking run AutoDockVina.
+2025-07-15 11:04:38 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 11:04:49 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 11:05:01 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 11:05:09 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 11:05:09 - Completed docking run AutoDockVina.
+2025-07-15 11:05:31 - DockStream version used: 1.0.0
+2025-07-15 11:05:31 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 11:05:31 - Starting generation of pool RDkit_pool.
+2025-07-15 11:05:31 - As input is SDF, coordinate generation is skipped.
+2025-07-15 11:05:31 - Completed construction of pool RDkit_pool.
+2025-07-15 11:05:31 - Starting docking run AutoDockVina.
+2025-07-15 11:05:42 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 11:05:54 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 11:06:04 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 11:06:12 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 11:06:12 - Completed docking run AutoDockVina.
+2025-07-15 11:38:09 - DockStream version used: 1.0.0
+2025-07-15 11:38:09 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 11:38:09 - Starting generation of pool RDkit_pool.
+2025-07-15 11:38:10 - As input is SDF, coordinate generation is skipped.
+2025-07-15 11:38:10 - Completed construction of pool RDkit_pool.
+2025-07-15 11:38:10 - Starting docking run AutoDockVina.
+2025-07-15 11:38:24 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 11:38:38 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 11:38:50 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 11:38:57 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 11:38:57 - Completed docking run AutoDockVina.
+2025-07-15 12:20:45 - DockStream version used: 1.0.0
+2025-07-15 12:20:45 - Unknown arguments: ['/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/docker.py'].
+2025-07-15 12:20:45 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 12:20:45 - Starting generation of pool RDkit_pool.
+2025-07-15 12:20:45 - As input is SDF, coordinate generation is skipped.
+2025-07-15 12:20:45 - Completed construction of pool RDkit_pool.
+2025-07-15 12:20:45 - Starting docking run AutoDockVina.
+2025-07-15 12:20:57 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 12:21:10 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 12:21:22 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 12:21:29 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 12:21:29 - Completed docking run AutoDockVina.
+2025-07-15 12:59:10 - DockStream version used: 1.0.0
+2025-07-15 12:59:10 - Unknown arguments: ['/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/docker.py'].
+2025-07-15 12:59:10 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 12:59:10 - Starting generation of pool RDkit_pool.
+2025-07-15 12:59:10 - Failed in constructing pool RDkit_pool.
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 40, in embed_ligands
+    prep = AutodockVinaLigandPreparator(ligands=list_ligands, pool_number=pool_number, **pool)  # Use AutoDock Vina preparator
+TypeError: __init__() got an unexpected keyword argument 'ligands'
+2025-07-15 12:59:10 - Exception reads: __init__() got an unexpected keyword argument 'ligands'.
+Traceback (most recent call last):
+  File "docker.py", line 130, in <module>
+    ligand_number_start=0)
+  File "/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/dockstream/utils/entry_point_functions/embedding.py", line 40, in embed_ligands
+    prep = AutodockVinaLigandPreparator(ligands=list_ligands, pool_number=pool_number, **pool)  # Use AutoDock Vina preparator
+TypeError: __init__() got an unexpected keyword argument 'ligands'
+2025-07-15 13:01:02 - DockStream version used: 1.0.0
+2025-07-15 13:01:02 - Unknown arguments: ['/home/protacinvent/Desktop/Getting-Started/protac-invent/DockStream-master/docker.py'].
+2025-07-15 13:01:02 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 13:01:02 - Starting generation of pool RDkit_pool.
+2025-07-15 13:01:02 - As input is SDF, coordinate generation is skipped.
+2025-07-15 13:01:02 - Completed construction of pool RDkit_pool.
+2025-07-15 13:01:02 - Starting docking run AutoDockVina.
+2025-07-15 13:01:13 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 13:01:25 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 13:01:37 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 13:01:44 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 13:01:44 - Completed docking run AutoDockVina.
+2025-07-15 14:24:33 - DockStream version used: 1.0.0
+2025-07-15 14:24:33 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 14:24:33 - Starting generation of pool RDkit_pool.
+2025-07-15 14:24:34 - As input is SDF, coordinate generation is skipped.
+2025-07-15 14:24:34 - Completed construction of pool RDkit_pool.
+2025-07-15 14:24:34 - Starting docking run AutoDockVina.
+2025-07-15 14:24:48 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 14:25:01 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 14:25:16 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 14:25:23 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 14:25:23 - Completed docking run AutoDockVina.
+2025-07-15 14:37:22 - DockStream version used: 1.0.0
+2025-07-15 14:37:22 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 14:37:22 - Starting generation of pool RDkit_pool.
+2025-07-15 14:37:22 - As input is SDF, coordinate generation is skipped.
+2025-07-15 14:37:22 - Completed construction of pool RDkit_pool.
+2025-07-15 14:37:22 - Starting docking run AutoDockVina.
+2025-07-15 14:37:27 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 14:37:27 - Generated dataframe is empty, skipping write-out (this probably means all poses were rejected).
+2025-07-15 14:37:27 - Completed docking run AutoDockVina.
+2025-07-15 14:38:23 - DockStream version used: 1.0.0
+2025-07-15 14:38:23 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 14:38:23 - Starting generation of pool RDkit_pool.
+2025-07-15 14:38:23 - As input is SDF, coordinate generation is skipped.
+2025-07-15 14:38:23 - Completed construction of pool RDkit_pool.
+2025-07-15 14:38:23 - Starting docking run AutoDockVina.
+2025-07-15 14:38:36 - |████████████████████---------------------------------------------| 31.9% 
+2025-07-15 14:38:47 - |█████████████████████████████████████████------------------------| 63.8% 
+2025-07-15 14:38:59 - |██████████████████████████████████████████████████████████████---| 95.7% 
+2025-07-15 14:39:06 - |█████████████████████████████████████████████████████████████████| 100.0% 
+2025-07-15 14:39:06 - Completed docking run AutoDockVina.
+2025-07-15 15:54:18 - DockStream version used: 1.0.0
+2025-07-15 15:54:18 - Could not load CCDC / Gold docker - if another backend is being used, you can safely ignore this warning. The exception message reads: No module named 'ccdc'
+2025-07-15 15:54:18 - Starting generation of pool RDkit_pool.
+2025-07-15 15:54:18 - As input is SDF, coordinate generation is skipped.
+2025-07-15 15:54:18 - Completed construction of pool RDkit_pool.
+2025-07-15 15:54:18 - Starting docking run AutoDockVina.

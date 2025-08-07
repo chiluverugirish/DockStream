@@ -1,0 +1,20 @@
+name: DockStream-master
+channels:
+  - conda-forge
+  - omnia
+  - plotly
+  - rdkit
+dependencies:
+  - python = 3.7
+  - jsonschema
+  - rdkit >= 2021
+  - matplotlib
+  - scikit-learn
+  - seaborn>=0.11.0
+  - pandas
+  - numpy
+  - openbabel
+  - openmm
+  - scipy
+  - pydantic
+  - pdbfixer
